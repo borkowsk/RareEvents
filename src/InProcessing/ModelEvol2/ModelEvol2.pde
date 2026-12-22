@@ -238,7 +238,7 @@ void simulationStep() {
       sa = fotosynteza(sa, sg, lightS);
       int secondPacked = packARGB(sa, sr, sg, sb);
       int pot = mozeMutuj(secondPacked);
-      int uposazenie = (fr & 0x3F) + 2; // zachowane z oryginału (z firstRGB.r)
+      int uposazenie = (sr & 0x3F) + 2; // poprawka błędu z oryginału (z firstRGB.r)
       int potA = uposazenie;
       pot = (pot & 0x00FFFFFF) | ((potA & 0xFF) << 24);
       uposazenie += liczKosztPotomka(pot);

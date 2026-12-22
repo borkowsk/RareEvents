@@ -54,7 +54,7 @@ void settings() {
 
 void setup() {
   surface.setTitle(modelTitle);
-  frameRate(160);
+  frameRate(130);
   noSmooth();
   bits = fillBitNumber();
   initialise();
@@ -276,11 +276,11 @@ void simulationStep() {
         }
       } else {
         if (fa > sa) {
-          fa = (int) (fa * 0.95);
-          sa = (int) (sa * 0.75);
+          fa = (int) (fa * 0.98);
+          sa = (int) (sa * 0.92);
         } else {
-          fa = (int) (fa * 0.75);
-          sa = (int) (sa * 0.95);
+          fa = (int) (fa * 0.92);
+          sa = (int) (sa * 0.98);
         }
       }
 

@@ -1,4 +1,5 @@
 Przygotuję teraz zwięzłą ściągę w formacie Markdown wyjaśniającą znaczenie kolorów oraz kanału przezroczystości (alfa) we wszystkich przeportowanych modelach.
+Dialog z GEMINI: https://gemini.google.com/app/8912826688fb0b11?hl=pl
 
 # Ściąga: jak rozumieć kolory w modelach
 
